@@ -16,6 +16,17 @@ No frameworks, no build step: one folder of hand-written files.
 
 ---
 
+## Watch the walkthrough
+
+[![Watch the three-minute walkthrough](docs/media/walkthrough-cover.jpg)](docs/media/dandali-walkthrough.mp4)
+
+Three minutes, recorded live: the sample workbook through filters and charts, the live GRID3 map
+zoomed to Kano with facility popups, the Ask engine, PNG export and the dark theme.
+[`docs/media/dandali-walkthrough.mp4`](docs/media/dandali-walkthrough.mp4) — 3:05, 1280×720, 10 MB.
+Music: “Drives Me Crazy (Instrumental)” — Styl-Plus.
+
+---
+
 ## What's in it
 
 Five tabs, each deep-linkable by hash (`#projects`, `#health`, `#showcase`, `#ask`, `#export`).
